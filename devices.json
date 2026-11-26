@@ -1,0 +1,36 @@
+{
+  "version": "2026-11-26",
+  "note": "w/h = 直向 CSS viewport；style: island | notch | punch | home | tablet | plain；platform: ios | ipad | android；pad = [上, 右, 下, 左] 外框厚度",
+  "devices": {
+    "iphone-se":         { "name": "iPhone SE",              "w": 375,  "h": 667,  "platform": "ios",     "style": "home",   "pad": [64, 14, 64, 14], "radius": 44 },
+    "iphone-17e":        { "name": "iPhone 17e",             "w": 390,  "h": 844,  "platform": "ios",     "style": "notch",  "pad": [12, 12, 12, 12], "radius": 52 },
+    "iphone-15":         { "name": "iPhone 15 / 16",         "w": 393,  "h": 852,  "platform": "ios",     "style": "island", "pad": [12, 12, 12, 12], "radius": 56 },
+    "iphone-17":         { "name": "iPhone 17",              "w": 402,  "h": 874,  "platform": "ios",     "style": "island", "pad": [11, 11, 11, 11], "radius": 58 },
+    "iphone-17-pro":     { "name": "iPhone 17 Pro / 18 Pro", "w": 402,  "h": 874,  "platform": "ios",     "style": "island", "pad": [10, 10, 10, 10], "radius": 58 },
+    "iphone-air":        { "name": "iPhone Air",             "w": 420,  "h": 912,  "platform": "ios",     "style": "island", "pad": [9, 9, 9, 9],     "radius": 60 },
+    "iphone-17-pro-max": { "name": "iPhone 17 / 18 Pro Max", "w": 440,  "h": 956,  "platform": "ios",     "style": "island", "pad": [10, 10, 10, 10], "radius": 62 },
+    "pixel-10":          { "name": "Pixel 10",               "w": 412,  "h": 924,  "platform": "android", "style": "punch",  "pad": [11, 11, 11, 11], "radius": 48 },
+    "pixel-10-pro":      { "name": "Pixel 10 Pro",           "w": 410,  "h": 912,  "platform": "android", "style": "punch",  "pad": [10, 10, 10, 10], "radius": 48 },
+    "galaxy-s26":        { "name": "Galaxy S26",             "w": 360,  "h": 780,  "platform": "android", "style": "punch",  "pad": [9, 9, 9, 9],     "radius": 42 },
+    "galaxy-s26-ultra":  { "name": "Galaxy S26 Ultra",       "w": 412,  "h": 891,  "platform": "android", "style": "punch",  "pad": [9, 9, 9, 9],     "radius": 30 },
+    "galaxy-fold7":      { "name": "Galaxy Z Fold7 外螢幕",  "w": 412,  "h": 960,  "platform": "android", "style": "punch",  "pad": [10, 10, 10, 10], "radius": 36 },
+    "galaxy-fold7-open": { "name": "Galaxy Z Fold7 展開",    "w": 984,  "h": 1092, "platform": "android", "style": "punch",  "pad": [12, 12, 12, 12], "radius": 30 },
+    "ipad-mini":         { "name": "iPad mini",              "w": 744,  "h": 1133, "platform": "ipad",    "style": "tablet", "pad": [20, 20, 20, 20], "radius": 38 },
+    "ipad-air":          { "name": "iPad Air 11\"",          "w": 820,  "h": 1180, "platform": "ipad",    "style": "tablet", "pad": [20, 20, 20, 20], "radius": 38 },
+    "ipad-pro-13":       { "name": "iPad Pro 13\"",          "w": 1032, "h": 1376, "platform": "ipad",    "style": "tablet", "pad": [18, 18, 18, 18], "radius": 36 }
+  },
+  "groups": [
+    ["iPhone",  ["iphone-se", "iphone-17e", "iphone-15", "iphone-17", "iphone-17-pro", "iphone-air", "iphone-17-pro-max"]],
+    ["Android", ["pixel-10", "pixel-10-pro", "galaxy-s26", "galaxy-s26-ultra", "galaxy-fold7", "galaxy-fold7-open"]],
+    ["iPad",    ["ipad-mini", "ipad-air", "ipad-pro-13"]]
+  ],
+  "legacy": {
+    "iphone-16-pro": "iphone-17-pro",
+    "iphone-16-max": "iphone-17-pro-max",
+    "pixel-8": "pixel-10",
+    "galaxy-s24": "galaxy-s26",
+    "galaxy-fold": "galaxy-fold7-open"
+  },
+  "default": "iphone-17",
+  "addOrder": ["pixel-10", "galaxy-s26", "iphone-17-pro-max", "iphone-se", "ipad-mini"]
+}
